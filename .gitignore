@@ -1,0 +1,14 @@
+# Python virtual environment — contains all installed packages
+.venv/
+
+# Dataset and output files — too large to commit
+*.csv
+
+# Python bytecode cache — auto-generated, not needed in version control
+__pycache__/
+
+# Claude Code project instructions — local development tool only
+CLAUDE.md
+
+# Generated chart images — recreated by running visualize.py
+charts/

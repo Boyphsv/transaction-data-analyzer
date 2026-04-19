@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.venv/bin/python visualize.py)",
+      "Bash(.venv/bin/python main.py)",
+      "Bash(grep -E \"\\\\.dist-info$\")",
+      "Bash(.venv/bin/python -c ' *)"
+    ]
+  }
+}
